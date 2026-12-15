@@ -1,0 +1,5 @@
+if(EXISTS "/root/deneva/build/tests/test_concurrency[1]_tests.cmake")
+  include("/root/deneva/build/tests/test_concurrency[1]_tests.cmake")
+else()
+  add_test(test_concurrency_NOT_BUILT test_concurrency_NOT_BUILT)
+endif()

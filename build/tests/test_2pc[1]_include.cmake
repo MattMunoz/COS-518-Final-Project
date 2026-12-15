@@ -1,0 +1,5 @@
+if(EXISTS "/root/deneva/build/tests/test_2pc[1]_tests.cmake")
+  include("/root/deneva/build/tests/test_2pc[1]_tests.cmake")
+else()
+  add_test(test_2pc_NOT_BUILT test_2pc_NOT_BUILT)
+endif()

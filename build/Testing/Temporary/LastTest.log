@@ -1,0 +1,597 @@
+Start testing: Dec 14 02:10 EST
+----------------------------------------------------------
+1/22 Testing: StorageTest.RowCreation
+1/22 Test: StorageTest.RowCreation
+Command: "/root/deneva/build/tests/test_storage" "--gtest_filter=StorageTest.RowCreation" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"StorageTest.RowCreation" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = StorageTest.RowCreation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.RowCreation
+[       OK ] StorageTest.RowCreation (0 ms)
+[----------] 1 test from StorageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"StorageTest.RowCreation" end time: Dec 14 02:10 EST
+"StorageTest.RowCreation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/22 Testing: StorageTest.TableInsertAndGet
+2/22 Test: StorageTest.TableInsertAndGet
+Command: "/root/deneva/build/tests/test_storage" "--gtest_filter=StorageTest.TableInsertAndGet" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"StorageTest.TableInsertAndGet" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = StorageTest.TableInsertAndGet
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.TableInsertAndGet
+[       OK ] StorageTest.TableInsertAndGet (0 ms)
+[----------] 1 test from StorageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"StorageTest.TableInsertAndGet" end time: Dec 14 02:10 EST
+"StorageTest.TableInsertAndGet" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/22 Testing: StorageTest.TxnContextReadWriteSets
+3/22 Test: StorageTest.TxnContextReadWriteSets
+Command: "/root/deneva/build/tests/test_storage" "--gtest_filter=StorageTest.TxnContextReadWriteSets" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"StorageTest.TxnContextReadWriteSets" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = StorageTest.TxnContextReadWriteSets
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.TxnContextReadWriteSets
+[       OK ] StorageTest.TxnContextReadWriteSets (0 ms)
+[----------] 1 test from StorageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"StorageTest.TxnContextReadWriteSets" end time: Dec 14 02:10 EST
+"StorageTest.TxnContextReadWriteSets" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/22 Testing: ConcurrencyTest.TwoPhaseLockingNoWait
+4/22 Test: ConcurrencyTest.TwoPhaseLockingNoWait
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.TwoPhaseLockingNoWait" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.TwoPhaseLockingNoWait" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.TwoPhaseLockingNoWait
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.TwoPhaseLockingNoWait
+[       OK ] ConcurrencyTest.TwoPhaseLockingNoWait (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.TwoPhaseLockingNoWait" end time: Dec 14 02:10 EST
+"ConcurrencyTest.TwoPhaseLockingNoWait" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/22 Testing: ConcurrencyTest.TwoPhaseLockingWaitDie
+5/22 Test: ConcurrencyTest.TwoPhaseLockingWaitDie
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.TwoPhaseLockingWaitDie" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.TwoPhaseLockingWaitDie" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.TwoPhaseLockingWaitDie
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.TwoPhaseLockingWaitDie
+[       OK ] ConcurrencyTest.TwoPhaseLockingWaitDie (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.TwoPhaseLockingWaitDie" end time: Dec 14 02:10 EST
+"ConcurrencyTest.TwoPhaseLockingWaitDie" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/22 Testing: ConcurrencyTest.OptimisticConcurrencyControl
+6/22 Test: ConcurrencyTest.OptimisticConcurrencyControl
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.OptimisticConcurrencyControl" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.OptimisticConcurrencyControl" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.OptimisticConcurrencyControl
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.OptimisticConcurrencyControl
+[       OK ] ConcurrencyTest.OptimisticConcurrencyControl (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.OptimisticConcurrencyControl" end time: Dec 14 02:10 EST
+"ConcurrencyTest.OptimisticConcurrencyControl" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/22 Testing: ConcurrencyTest.MultiVersionConcurrencyControl
+7/22 Test: ConcurrencyTest.MultiVersionConcurrencyControl
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.MultiVersionConcurrencyControl" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.MultiVersionConcurrencyControl" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.MultiVersionConcurrencyControl
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.MultiVersionConcurrencyControl
+[       OK ] ConcurrencyTest.MultiVersionConcurrencyControl (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.MultiVersionConcurrencyControl" end time: Dec 14 02:10 EST
+"ConcurrencyTest.MultiVersionConcurrencyControl" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/22 Testing: ConcurrencyTest.CalvinDeterministicLocking
+8/22 Test: ConcurrencyTest.CalvinDeterministicLocking
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.CalvinDeterministicLocking" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.CalvinDeterministicLocking" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.CalvinDeterministicLocking
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.CalvinDeterministicLocking
+[       OK ] ConcurrencyTest.CalvinDeterministicLocking (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.CalvinDeterministicLocking" end time: Dec 14 02:10 EST
+"ConcurrencyTest.CalvinDeterministicLocking" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/22 Testing: ConcurrencyTest.SiloEpochCommit
+9/22 Test: ConcurrencyTest.SiloEpochCommit
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.SiloEpochCommit" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.SiloEpochCommit" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.SiloEpochCommit
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.SiloEpochCommit
+[       OK ] ConcurrencyTest.SiloEpochCommit (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.SiloEpochCommit" end time: Dec 14 02:10 EST
+"ConcurrencyTest.SiloEpochCommit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/22 Testing: ConcurrencyTest.TicTocDynamicTimestamping
+10/22 Test: ConcurrencyTest.TicTocDynamicTimestamping
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.TicTocDynamicTimestamping" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.TicTocDynamicTimestamping" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.TicTocDynamicTimestamping
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.TicTocDynamicTimestamping
+[       OK ] ConcurrencyTest.TicTocDynamicTimestamping (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.TicTocDynamicTimestamping" end time: Dec 14 02:10 EST
+"ConcurrencyTest.TicTocDynamicTimestamping" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/22 Testing: ConcurrencyTest.TwoPhaseLockingSharedReads
+11/22 Test: ConcurrencyTest.TwoPhaseLockingSharedReads
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.TwoPhaseLockingSharedReads" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.TwoPhaseLockingSharedReads" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.TwoPhaseLockingSharedReads
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.TwoPhaseLockingSharedReads
+[       OK ] ConcurrencyTest.TwoPhaseLockingSharedReads (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.TwoPhaseLockingSharedReads" end time: Dec 14 02:10 EST
+"ConcurrencyTest.TwoPhaseLockingSharedReads" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/22 Testing: ConcurrencyTest.MVCCVersionChainAndWriteConflict
+12/22 Test: ConcurrencyTest.MVCCVersionChainAndWriteConflict
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.MVCCVersionChainAndWriteConflict" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.MVCCVersionChainAndWriteConflict" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.MVCCVersionChainAndWriteConflict
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.MVCCVersionChainAndWriteConflict
+[       OK ] ConcurrencyTest.MVCCVersionChainAndWriteConflict (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.MVCCVersionChainAndWriteConflict" end time: Dec 14 02:10 EST
+"ConcurrencyTest.MVCCVersionChainAndWriteConflict" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/22 Testing: ConcurrencyTest.SiloConflictDetection
+13/22 Test: ConcurrencyTest.SiloConflictDetection
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.SiloConflictDetection" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.SiloConflictDetection" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.SiloConflictDetection
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.SiloConflictDetection
+[       OK ] ConcurrencyTest.SiloConflictDetection (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.SiloConflictDetection" end time: Dec 14 02:10 EST
+"ConcurrencyTest.SiloConflictDetection" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/22 Testing: ConcurrencyTest.TicTocConflictDetection
+14/22 Test: ConcurrencyTest.TicTocConflictDetection
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.TicTocConflictDetection" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.TicTocConflictDetection" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.TicTocConflictDetection
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.TicTocConflictDetection
+[       OK ] ConcurrencyTest.TicTocConflictDetection (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.TicTocConflictDetection" end time: Dec 14 02:10 EST
+"ConcurrencyTest.TicTocConflictDetection" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/22 Testing: ConcurrencyTest.PolyjuiceExecutionAndConflict
+15/22 Test: ConcurrencyTest.PolyjuiceExecutionAndConflict
+Command: "/root/deneva/build/tests/test_concurrency" "--gtest_filter=ConcurrencyTest.PolyjuiceExecutionAndConflict" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ConcurrencyTest.PolyjuiceExecutionAndConflict" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ConcurrencyTest.PolyjuiceExecutionAndConflict
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConcurrencyTest
+[ RUN      ] ConcurrencyTest.PolyjuiceExecutionAndConflict
+[       OK ] ConcurrencyTest.PolyjuiceExecutionAndConflict (0 ms)
+[----------] 1 test from ConcurrencyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConcurrencyTest.PolyjuiceExecutionAndConflict" end time: Dec 14 02:10 EST
+"ConcurrencyTest.PolyjuiceExecutionAndConflict" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/22 Testing: ThreadPoolTest.ConcurrentTaskExecution
+16/22 Test: ThreadPoolTest.ConcurrentTaskExecution
+Command: "/root/deneva/build/tests/test_thread_pool" "--gtest_filter=ThreadPoolTest.ConcurrentTaskExecution" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"ThreadPoolTest.ConcurrentTaskExecution" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ThreadPoolTest.ConcurrentTaskExecution
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ThreadPoolTest
+[ RUN      ] ThreadPoolTest.ConcurrentTaskExecution
+[       OK ] ThreadPoolTest.ConcurrentTaskExecution (0 ms)
+[----------] 1 test from ThreadPoolTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ThreadPoolTest.ConcurrentTaskExecution" end time: Dec 14 02:10 EST
+"ThreadPoolTest.ConcurrentTaskExecution" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/22 Testing: WorkloadTest.YCSBExecution
+17/22 Test: WorkloadTest.YCSBExecution
+Command: "/root/deneva/build/tests/test_workload" "--gtest_filter=WorkloadTest.YCSBExecution" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"WorkloadTest.YCSBExecution" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = WorkloadTest.YCSBExecution
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WorkloadTest
+[ RUN      ] WorkloadTest.YCSBExecution
+[       OK ] WorkloadTest.YCSBExecution (0 ms)
+[----------] 1 test from WorkloadTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"WorkloadTest.YCSBExecution" end time: Dec 14 02:10 EST
+"WorkloadTest.YCSBExecution" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/22 Testing: TransportTest.LoopbackPacketSendReceive
+18/22 Test: TransportTest.LoopbackPacketSendReceive
+Command: "/root/deneva/build/tests/test_transport" "--gtest_filter=TransportTest.LoopbackPacketSendReceive" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"TransportTest.LoopbackPacketSendReceive" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TransportTest.LoopbackPacketSendReceive
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TransportTest
+[ RUN      ] TransportTest.LoopbackPacketSendReceive
+[       OK ] TransportTest.LoopbackPacketSendReceive (202 ms)
+[----------] 1 test from TransportTest (203 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (203 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.21 sec
+----------------------------------------------------------
+Test Passed.
+"TransportTest.LoopbackPacketSendReceive" end time: Dec 14 02:10 EST
+"TransportTest.LoopbackPacketSendReceive" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/22 Testing: TwoPhaseCommitTest.GlobalCommitWorkflow
+19/22 Test: TwoPhaseCommitTest.GlobalCommitWorkflow
+Command: "/root/deneva/build/tests/test_2pc" "--gtest_filter=TwoPhaseCommitTest.GlobalCommitWorkflow" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"TwoPhaseCommitTest.GlobalCommitWorkflow" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TwoPhaseCommitTest.GlobalCommitWorkflow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TwoPhaseCommitTest
+[ RUN      ] TwoPhaseCommitTest.GlobalCommitWorkflow
+[       OK ] TwoPhaseCommitTest.GlobalCommitWorkflow (102 ms)
+[----------] 1 test from TwoPhaseCommitTest (102 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (102 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"TwoPhaseCommitTest.GlobalCommitWorkflow" end time: Dec 14 02:10 EST
+"TwoPhaseCommitTest.GlobalCommitWorkflow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/22 Testing: PartitionTest.KeyRouting
+20/22 Test: PartitionTest.KeyRouting
+Command: "/root/deneva/build/tests/test_partition" "--gtest_filter=PartitionTest.KeyRouting" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"PartitionTest.KeyRouting" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PartitionTest.KeyRouting
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PartitionTest
+[ RUN      ] PartitionTest.KeyRouting
+[       OK ] PartitionTest.KeyRouting (0 ms)
+[----------] 1 test from PartitionTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"PartitionTest.KeyRouting" end time: Dec 14 02:10 EST
+"PartitionTest.KeyRouting" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/22 Testing: MPMCQueueTest.BasicEnqueueDequeue
+21/22 Test: MPMCQueueTest.BasicEnqueueDequeue
+Command: "/root/deneva/build/tests/test_mpmc_queue" "--gtest_filter=MPMCQueueTest.BasicEnqueueDequeue" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"MPMCQueueTest.BasicEnqueueDequeue" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MPMCQueueTest.BasicEnqueueDequeue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MPMCQueueTest
+[ RUN      ] MPMCQueueTest.BasicEnqueueDequeue
+[       OK ] MPMCQueueTest.BasicEnqueueDequeue (0 ms)
+[----------] 1 test from MPMCQueueTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MPMCQueueTest.BasicEnqueueDequeue" end time: Dec 14 02:10 EST
+"MPMCQueueTest.BasicEnqueueDequeue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/22 Testing: MPMCQueueTest.ConcurrentProducersConsumers
+22/22 Test: MPMCQueueTest.ConcurrentProducersConsumers
+Command: "/root/deneva/build/tests/test_mpmc_queue" "--gtest_filter=MPMCQueueTest.ConcurrentProducersConsumers" "--gtest_also_run_disabled_tests"
+Directory: /root/deneva/build/tests
+"MPMCQueueTest.ConcurrentProducersConsumers" start time: Dec 14 02:10 EST
+Output:
+----------------------------------------------------------
+Running main() from /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MPMCQueueTest.ConcurrentProducersConsumers
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MPMCQueueTest
+[ RUN      ] MPMCQueueTest.ConcurrentProducersConsumers
+[       OK ] MPMCQueueTest.ConcurrentProducersConsumers (4 ms)
+[----------] 1 test from MPMCQueueTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MPMCQueueTest.ConcurrentProducersConsumers" end time: Dec 14 02:10 EST
+"MPMCQueueTest.ConcurrentProducersConsumers" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 14 02:10 EST

@@ -1,0 +1,142 @@
+[
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/build/_deps/googletest-src/googlemock/include -I/root/deneva/build/_deps/googletest-src/googlemock -isystem /root/deneva/build/_deps/googletest-src/googletest/include -isystem /root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -Wpedantic -O3 -std=c++20 -o _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /root/deneva/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "file": "/root/deneva/build/_deps/googletest-src/googlemock/src/gmock-all.cc"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -isystem /root/deneva/build/_deps/googletest-src/googlemock/include -isystem /root/deneva/build/_deps/googletest-src/googlemock -isystem /root/deneva/build/_deps/googletest-src/googletest/include -isystem /root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -Wpedantic -O3 -std=c++20 -o _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /root/deneva/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "file": "/root/deneva/build/_deps/googletest-src/googlemock/src/gmock_main.cc"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/build/_deps/googletest-src/googletest/include -I/root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -Wpedantic -O3 -std=c++20 -o _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /root/deneva/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "file": "/root/deneva/build/_deps/googletest-src/googletest/src/gtest-all.cc"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -isystem /root/deneva/build/_deps/googletest-src/googletest/include -isystem /root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -Wpedantic -O3 -std=c++20 -o _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "file": "/root/deneva/build/_deps/googletest-src/googletest/src/gtest_main.cc"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/storage/row.cpp.o -c /root/deneva/src/storage/row.cpp",
+  "file": "/root/deneva/src/storage/row.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/storage/txn_context.cpp.o -c /root/deneva/src/storage/txn_context.cpp",
+  "file": "/root/deneva/src/storage/txn_context.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/concurrency/txn_manager.cpp.o -c /root/deneva/src/concurrency/txn_manager.cpp",
+  "file": "/root/deneva/src/concurrency/txn_manager.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/concurrency/two_phase_locking.cpp.o -c /root/deneva/src/concurrency/two_phase_locking.cpp",
+  "file": "/root/deneva/src/concurrency/two_phase_locking.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/concurrency/occ.cpp.o -c /root/deneva/src/concurrency/occ.cpp",
+  "file": "/root/deneva/src/concurrency/occ.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/concurrency/mvcc.cpp.o -c /root/deneva/src/concurrency/mvcc.cpp",
+  "file": "/root/deneva/src/concurrency/mvcc.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/concurrency/calvin.cpp.o -c /root/deneva/src/concurrency/calvin.cpp",
+  "file": "/root/deneva/src/concurrency/calvin.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/concurrency/silo.cpp.o -c /root/deneva/src/concurrency/silo.cpp",
+  "file": "/root/deneva/src/concurrency/silo.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/concurrency/tictoc.cpp.o -c /root/deneva/src/concurrency/tictoc.cpp",
+  "file": "/root/deneva/src/concurrency/tictoc.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/concurrency/polyjuice.cpp.o -c /root/deneva/src/concurrency/polyjuice.cpp",
+  "file": "/root/deneva/src/concurrency/polyjuice.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/common/thread_pool.cpp.o -c /root/deneva/src/common/thread_pool.cpp",
+  "file": "/root/deneva/src/common/thread_pool.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/workload/ycsb_generator.cpp.o -c /root/deneva/src/workload/ycsb_generator.cpp",
+  "file": "/root/deneva/src/workload/ycsb_generator.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/transport/socket_manager.cpp.o -c /root/deneva/src/transport/socket_manager.cpp",
+  "file": "/root/deneva/src/transport/socket_manager.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/transport/two_phase_commit.cpp.o -c /root/deneva/src/transport/two_phase_commit.cpp",
+  "file": "/root/deneva/src/transport/two_phase_commit.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o src/CMakeFiles/deneva_core.dir/transport/partition_manager.cpp.o -c /root/deneva/src/transport/partition_manager.cpp",
+  "file": "/root/deneva/src/transport/partition_manager.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -isystem /root/deneva/build/_deps/googletest-src/googletest/include -isystem /root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o tests/CMakeFiles/test_storage.dir/test_storage.cpp.o -c /root/deneva/tests/test_storage.cpp",
+  "file": "/root/deneva/tests/test_storage.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -isystem /root/deneva/build/_deps/googletest-src/googletest/include -isystem /root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o tests/CMakeFiles/test_concurrency.dir/test_concurrency.cpp.o -c /root/deneva/tests/test_concurrency.cpp",
+  "file": "/root/deneva/tests/test_concurrency.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -isystem /root/deneva/build/_deps/googletest-src/googletest/include -isystem /root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o tests/CMakeFiles/test_thread_pool.dir/test_thread_pool.cpp.o -c /root/deneva/tests/test_thread_pool.cpp",
+  "file": "/root/deneva/tests/test_thread_pool.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -isystem /root/deneva/build/_deps/googletest-src/googletest/include -isystem /root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o tests/CMakeFiles/test_workload.dir/test_workload.cpp.o -c /root/deneva/tests/test_workload.cpp",
+  "file": "/root/deneva/tests/test_workload.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -isystem /root/deneva/build/_deps/googletest-src/googletest/include -isystem /root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o tests/CMakeFiles/test_transport.dir/test_transport.cpp.o -c /root/deneva/tests/test_transport.cpp",
+  "file": "/root/deneva/tests/test_transport.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -isystem /root/deneva/build/_deps/googletest-src/googletest/include -isystem /root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o tests/CMakeFiles/test_2pc.dir/test_2pc.cpp.o -c /root/deneva/tests/test_2pc.cpp",
+  "file": "/root/deneva/tests/test_2pc.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -isystem /root/deneva/build/_deps/googletest-src/googletest/include -isystem /root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o tests/CMakeFiles/test_partition.dir/test_partition.cpp.o -c /root/deneva/tests/test_partition.cpp",
+  "file": "/root/deneva/tests/test_partition.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -isystem /root/deneva/build/_deps/googletest-src/googletest/include -isystem /root/deneva/build/_deps/googletest-src/googletest -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o tests/CMakeFiles/test_mpmc_queue.dir/test_mpmc_queue.cpp.o -c /root/deneva/tests/test_mpmc_queue.cpp",
+  "file": "/root/deneva/tests/test_mpmc_queue.cpp"
+},
+{
+  "directory": "/root/deneva/build",
+  "command": "/usr/bin/c++ -I/root/deneva/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -std=gnu++20 -o benchmarks/CMakeFiles/main_benchmark.dir/main_benchmark.cpp.o -c /root/deneva/benchmarks/main_benchmark.cpp",
+  "file": "/root/deneva/benchmarks/main_benchmark.cpp"
+}
+]

@@ -1,0 +1,7 @@
+add_test( StorageTest.RowCreation /root/deneva/build/tests/test_storage [==[--gtest_filter=StorageTest.RowCreation]==] --gtest_also_run_disabled_tests)
+set_tests_properties( StorageTest.RowCreation PROPERTIES WORKING_DIRECTORY /root/deneva/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test( StorageTest.TableInsertAndGet /root/deneva/build/tests/test_storage [==[--gtest_filter=StorageTest.TableInsertAndGet]==] --gtest_also_run_disabled_tests)
+set_tests_properties( StorageTest.TableInsertAndGet PROPERTIES WORKING_DIRECTORY /root/deneva/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test( StorageTest.TxnContextReadWriteSets /root/deneva/build/tests/test_storage [==[--gtest_filter=StorageTest.TxnContextReadWriteSets]==] --gtest_also_run_disabled_tests)
+set_tests_properties( StorageTest.TxnContextReadWriteSets PROPERTIES WORKING_DIRECTORY /root/deneva/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set( test_storage_TESTS StorageTest.RowCreation StorageTest.TableInsertAndGet StorageTest.TxnContextReadWriteSets)

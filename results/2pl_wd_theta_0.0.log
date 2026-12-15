@@ -1,0 +1,21 @@
+=================================================
+        DENEVA DISTRIBUTED BENCHMARK HARNESS     
+=================================================
+ Node ID          : 0
+ Total Nodes      : 1
+ CC Algorithm     : 2pl_wd
+ Worker Threads   : 4
+ Zipf Skew (theta): 0
+ Target Txns      : 50000
+ Total Records    : 10000
+-------------------------------------------------
+
+=================================================
+               BENCHMARK RESULTS                 
+=================================================
+ Execution Time   : 0.1312 sec
+ Committed Txns   : 50000
+ Aborted Retries  : 8315
+ Abort Rate       : 14.26 %
+ Throughput       : 381233.97 txns/sec
+=================================================

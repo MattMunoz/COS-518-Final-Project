@@ -1,0 +1,23 @@
+StorageTest.RowCreation 29 9.96295e-05
+StorageTest.TableInsertAndGet 29 8.61015e-05
+StorageTest.TxnContextReadWriteSets 29 8.74554e-05
+ConcurrencyTest.TwoPhaseLockingNoWait 28 9.07586e-05
+ThreadPoolTest.ConcurrentTaskExecution 27 0.000118481
+WorkloadTest.YCSBExecution 26 0.000102565
+ConcurrencyTest.OptimisticConcurrencyControl 25 0.000103127
+TransportTest.LoopbackPacketSendReceive 18 0.011475
+TwoPhaseCommitTest.GlobalCommitWorkflow 22 0.00498588
+PartitionTest.KeyRouting 21 0.000296887
+ConcurrencyTest.TwoPhaseLockingWaitDie 14 0.000197829
+ConcurrencyTest.MultiVersionConcurrencyControl 12 0.000208012
+ConcurrencyTest.CalvinDeterministicLocking 12 0.000200849
+MPMCQueueTest.BasicEnqueueDequeue 11 0.000407592
+MPMCQueueTest.ConcurrentProducersConsumers 11 0.000742504
+ConcurrencyTest.SiloEpochCommit 10 0.000266477
+ConcurrencyTest.TicTocDynamicTimestamping 8 0.000297414
+ConcurrencyTest.TwoPhaseLockingSharedReads 5 0.000547395
+ConcurrencyTest.MVCCVersionChainAndWriteConflict 5 0.000499458
+ConcurrencyTest.SiloConflictDetection 5 0.000527131
+ConcurrencyTest.TicTocConflictDetection 5 0.000480874
+ConcurrencyTest.PolyjuiceExecutionAndConflict 5 0.00050762
+---

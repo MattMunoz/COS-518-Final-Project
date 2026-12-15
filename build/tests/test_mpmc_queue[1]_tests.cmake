@@ -1,0 +1,5 @@
+add_test( MPMCQueueTest.BasicEnqueueDequeue /root/deneva/build/tests/test_mpmc_queue [==[--gtest_filter=MPMCQueueTest.BasicEnqueueDequeue]==] --gtest_also_run_disabled_tests)
+set_tests_properties( MPMCQueueTest.BasicEnqueueDequeue PROPERTIES WORKING_DIRECTORY /root/deneva/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test( MPMCQueueTest.ConcurrentProducersConsumers /root/deneva/build/tests/test_mpmc_queue [==[--gtest_filter=MPMCQueueTest.ConcurrentProducersConsumers]==] --gtest_also_run_disabled_tests)
+set_tests_properties( MPMCQueueTest.ConcurrentProducersConsumers PROPERTIES WORKING_DIRECTORY /root/deneva/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set( test_mpmc_queue_TESTS MPMCQueueTest.BasicEnqueueDequeue MPMCQueueTest.ConcurrentProducersConsumers)

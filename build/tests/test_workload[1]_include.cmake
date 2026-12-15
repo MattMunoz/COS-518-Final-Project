@@ -1,0 +1,5 @@
+if(EXISTS "/root/deneva/build/tests/test_workload[1]_tests.cmake")
+  include("/root/deneva/build/tests/test_workload[1]_tests.cmake")
+else()
+  add_test(test_workload_NOT_BUILT test_workload_NOT_BUILT)
+endif()

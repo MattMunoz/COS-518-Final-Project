@@ -1,0 +1,5 @@
+if(EXISTS "/root/deneva/build/tests/test_thread_pool[1]_tests.cmake")
+  include("/root/deneva/build/tests/test_thread_pool[1]_tests.cmake")
+else()
+  add_test(test_thread_pool_NOT_BUILT test_thread_pool_NOT_BUILT)
+endif()
